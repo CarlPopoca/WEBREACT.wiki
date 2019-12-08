@@ -1,19 +1,44 @@
 
+
 Abra un cmd y posicionese en la carpeta donde tendra el codigo del aplicativo, y ejecute el siguiente comando:
 	
-	create-react-app webreactreduxcontactos
+	create-react-app webreactcontactos
+	
+*******************************************************
+Iniciar el servidor de desarrollo:
+	 yarn start
 
-Comandos para la configuración de la aplicación
+Generar el build:
+	yarn build
 
-	yarn add react react-dom react-router react-router-dom bootstrap reactstrap react-bootstrap redux react-redux 
-        redux-devtools-extension redux-thunk react-fetch react-confirm-alert react-md-spinner @fortawesome/fontawesome- 
-        svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome @fortawesome/free-brands-svg-icons
+Correr una prueba:
+	yarn test
 
-Añadir carpeta node_modules a repositorio de github, siga las siguientes instrucciones
+Remover esta herramienta y copias de dependencias de compilación, configuración de archivos y scripts en el 
+directorio de la aplicación:
 
-	Abra el archivo .gitignore y quite la línea de código /node_modules
+  yarn eject
+********************************************************
 
-	Nota: Se recomienta que no la quite ya que ocupara muchos megas en el repositorio y además se pueden descargar 
-        todas las librerías ejecutando el 
-	comando npm install sobre la carpeta de la aplicación, ya que todas las dependencias estan declaradas en el archivo package.json
+Posicionese en la carpeta del código de la aplicación y ejecute los siguientes comandos:
+
+	yarn add react react-dom react-router-dom react-bootstrap bootstrap reactstrap axios react-confirm-alert react-md-spinner
+
+Agregue las siguientes librerias para iconos de forawesome:
+
+	yarn add @fortawesome/fontawesome-svg-core
+	yarn add @fortawesome/free-solid-svg-icons
+	yarn add @fortawesome/react-fontawesome
+	yarn add @fortawesome/free-brands-svg-icons
+
+Importe los estilos de bootstrap en el archivo src/index.js:
+
+	import 'bootstrap/dist/css/bootstrap.min.css';
+
+Importe componentes de reactstrap  en el archivo src/App.js, ejemplo:
+
+	import { Table, Button} from 'reactstrap';
+
+	Nota: Si quiere conocer más acerca de estos comando vaya a la página https://reactstrap.github.io/ 
+
 
