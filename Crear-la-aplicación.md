@@ -1,13 +1,15 @@
 
-
 Abra un cmd y posicionese en la carpeta donde tendra el codigo del aplicativo, y ejecute el siguiente comando:
 	
 	create-react-app webreactcontactos
 	
 *******************************************************
+
+Acontinuación algunos comandos para trabajar.
+
 Iniciar el servidor de desarrollo:
 
-	 yarn start
+	yarn start
 
 Generar el build:
 
@@ -20,7 +22,7 @@ Correr una prueba:
 Remover esta herramienta y copias de dependencias de compilación, configuración de archivos y scripts en el 
 directorio de la aplicación:
 
-       yarn eject
+  	yarn eject
 ********************************************************
 
 Posicionese en la carpeta del código de la aplicación y ejecute los siguientes comandos:
